@@ -1,0 +1,55 @@
+.stopwatch-card {
+  max-width: 520px;
+}
+
+.icon-circle {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8efff;
+  color: #0d6efd;
+  border-radius: 50%;
+  font-size: 30px;
+}
+
+.timer-display {
+  background: #f5f7fb;
+  border: 1px solid #e9edf5;
+}
+
+.timer-text {
+  font-size: clamp(2.5rem, 9vw, 4.5rem);
+  font-weight: 700;
+  letter-spacing: 3px;
+  font-variant-numeric: tabular-nums;
+  color: #172554;
+}
+
+.status-indicator {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #adb5bd;
+  margin-right: 5px;
+}
+
+.status-indicator.running {
+  background: #198754;
+  box-shadow: 0 0 0 4px rgba(25, 135, 84, 0.12);
+}
+
+.lap-container {
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.btn {
+  font-weight: 600;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+}
